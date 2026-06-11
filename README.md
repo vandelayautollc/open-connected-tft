@@ -66,7 +66,8 @@ quit out of bluetoothctl now that TFT and PC are paired
 `quit`
 
 Now you should have an open connection to the TFT and you can browse extended data:
-```j@pi:~/open-connected-tft $ python cluster_dump_poc.py BC:12:34:56:78:90
+```
+j@pi:~/open-connected-tft $ python cluster_dump_poc.py BC:12:34:56:78:90
   service-in (km)   7504.0
   fuel (%)          54.0
   range (km)        209.0
