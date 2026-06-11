@@ -26,10 +26,13 @@ sudo systemctl daemon-reload && sudo systemctl restart bluetooth
 ```
 
 Set the bluetooth class of device to phone (this will let it show up in the cluster pairing menu):
+
 `sudo hciconfig hci0 class 0x5a020c`
 
 Now we will need to start the SPP server. This tells the cluster that we are able to speak its extended protocol:
+
 `sudo python3 ./advertise_spp.py`
+
 (run this in a separate tab or with screen / nohup - it will need to stay running in the background)
 
 Start pulseaudio and ofono (TBD: this might not be necessary, but I think the TFT _does_ require us to advertise some kind of HSP + A2DP support and this works)
