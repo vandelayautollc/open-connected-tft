@@ -33,8 +33,10 @@ Now we will need to start the SPP server. This tells the cluster that we are abl
 (run this in a separate tab or with screen / nohup - it will need to stay running in the background)
 
 Start pulseaudio and ofono (TBD: this might not be necessary, but I think the TFT _does_ require us to advertise some kind of HSP + A2DP support and this works)
-```sudo systemctl start pulseaudio
-sudo systemctl start ofono```
+```
+sudo systemctl start pulseaudio
+sudo systemctl start ofono
+```
 
 now we can pair the PC and TFT cluster.
 On the PC:
