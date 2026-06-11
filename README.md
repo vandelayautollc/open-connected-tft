@@ -7,7 +7,7 @@ Documentation and example scripts for interacting with the TFT instrument cluste
 This work has been done against a 6.5" 2019 model with the latest dealer updates.
 
 ## Requirements
-The instructions here assume debian linux but are pretty univeral you may just need to translate python package version names (todo, proper venv) 
+The instructions here assume debian linux but are pretty univeral you may just need to translate python package versions and names (todo, proper venv) 
 
 Hardware-wise anything with root + bluetooth should work
 
