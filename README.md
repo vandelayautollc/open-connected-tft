@@ -50,19 +50,21 @@ bluetoothctl
 > pairable on
 ```
 
-Now go to the bike, settings -> connections -> mobile device
+Now go to the bike, settings -> connections -> mobile device -> pair with your PC
 
-Back on the PC you should see pairing requests
-type "yes" and hit enter a few times as required
-NOTE the hardware address that is showing up, we will need it later
-it will be 12 digits separated by colons (:) like
+Back on the PC you should see pairing requests.
+Type "yes" and hit enter a few times as required.
+
+NOTE the hardware address that is showing up, we will need it later.
+
+It will be 12 digits separated by colons (:) like
 `BC:75:12:34:56:78`
 
-you can type
+You can type
 `trust BC:75:12:34:56:78` (with your hw addr) 
 to automatically allow re-pairing in the future
 
-quit out of bluetoothctl now that TFT and PC are paired
+Quit out of bluetoothctl now that TFT and PC are paired
 `quit`
 
 Now you should have an open connection to the TFT and you can browse extended data:
